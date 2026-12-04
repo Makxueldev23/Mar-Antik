@@ -1,0 +1,16 @@
+.vercel/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Original do anuncio mantido como copia local
+/assets/img/galeria/Anúncio Vintage de Molduras e Restauração.png
+
+# Arquivos locais
+Thumbs.db
+.DS_Store
+.envrc
