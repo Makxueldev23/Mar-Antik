@@ -98,8 +98,6 @@ window.MAR_ANTIK = {
     { categoria: "restaurados",  src: "assets/img/25-espelho-classico-final.webp", largura: 1536, altura: 978,
       alt: "Espelho clássico restaurado com moldura entalhada", legenda: "Espelho clássico restaurado" },
     { categoria: "restaurados",  src: "assets/img/26-espelho-classico-restauracao-2.webp", largura: 1536, altura: 1471,
-      alt: "Detalhe das peças da moldura do espelho durante o restauro", legenda: "Espelho clássico — etapa de restauração 2" },
-    { categoria: "restaurados",  src: "assets/img/27-espelho-classico-restauracao-3.webp", largura: 1536, altura: 1536,
-      alt: "Peças decorativas do espelho clássico em processo de reparo", legenda: "Espelho clássico — etapa de restauração 3" },
+      alt: "Detalhe das peças da moldura do espelho durante o restauro", legenda: "Espelho clássico — etapa de restauração" },
   ],
 };
